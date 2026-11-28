@@ -1,0 +1,21 @@
+# dbt
+target/
+dbt_packages/
+logs/
+dbt_internal_packages/
+
+# DuckDB
+*.duckdb
+*.duckdb.wal
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# PyCharm
+.idea/
+
+# Environment
+.env
