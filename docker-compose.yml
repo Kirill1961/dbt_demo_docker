@@ -1,0 +1,9 @@
+services:
+  dbt:
+    build: .
+    container_name: dbt_demo
+    volumes:
+      - .:/usr/app
+      - ./profiles:/root/.dbt
+    working_dir: /usr/app
+    command: ["bash"]
