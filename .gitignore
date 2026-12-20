@@ -19,3 +19,8 @@ venv/
 
 # Environment
 .env
+
+# Metabase
+metabase/plugins/*.jar
+metabase/data/
+profiles/.user.yml

@@ -7,3 +7,14 @@ services:
       - ./profiles:/root/.dbt
     working_dir: /usr/app
     command: ["bash"]
+
+  metabase:
+    build:
+      context: ./metabase
+      dockerfile: Dockerfile
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./dev.duckdb:/db/dev.duckdb  # Доступ к duckdb
+      - ./metabase/data:/metabase-data  # Сохранение данных в metabase
+      #- ./metabase/plugins:/plugins  # Доступ к драйверу
