@@ -12,8 +12,7 @@ models:
           - not_null
       - name: product
         description: "example"
-#        data_tests:
-#          - unique
+
 
   - name: stg_sales
     description: "data preparation"

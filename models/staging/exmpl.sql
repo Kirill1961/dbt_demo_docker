@@ -1,3 +1,7 @@
+/*
+Примеры: комментарий Jinja и исходные данные
+ */
+
 {#{{ config(materialized='table') }}#}
 
 {#select *#}

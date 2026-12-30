@@ -6,7 +6,6 @@
     * Фильтрует Null
 2 dbt читает schema и число столбцов должно быть = числу тестов в schema
 3 Все этапы модели должны быть в одном select
-
 */
 with columns_cast as(
     select
