@@ -1,26 +1,10 @@
+"""
+Генерация синтетических данных для учебного проекта dbt_demo_docker
+"""
+
 import sqlite3
-# import duckdb
 import pandas as pd
 import numpy as np
-
-# path = r"C:/Users/Kirill/PycharmProjects/pythonProject2/tut.db"
-
-# conn = sqlite3.connect("tut.db")
-# conn = sqlite3.connect("delta.db")
-#
-# cur = conn.cursor()
-#
-# res = cur.fetchall()
-
-# cur.execute("select * from Shop")
-# res = cur.fetchmany(size=10)
-# print(res)
-
-# TODO Имена столбцов таблицы
-# cur.execute("SELECT name FROM sqlite_master WHERE type='table'")
-# print(cur.fetchall())
-
-
 
 np.random.seed(10)
 
